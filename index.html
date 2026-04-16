@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wilson — the AI that already knows you</title>
+<meta name="description" content="Wilson is a macOS work companion that reads your email, calendar, Slack, and projects so you don't have to explain yourself every time.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- The orb, a fixed layer behind everything -->
+<div class="orb-stage" aria-hidden="true">
+  <div class="orb"></div>
+  <canvas class="orb-canvas"></canvas>
+  <div class="vignette"></div>
+</div>
+
+<!-- Nav -->
+<header class="nav">
+  <div class="nav__brand">
+    <span class="nav__dot" aria-hidden="true"></span>
+    <span>WILSON</span>
+  </div>
+  <a href="index.html" aria-current="page">Home</a>
+  <a href="pricing.html">Pricing</a>
+  <a href="download.html">Download</a>
+  <button class="theme-toggle" data-theme-toggle aria-label="Toggle theme">
+    <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+    <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+  </button>
+  <a href="download.html" class="nav__cta">Download</a>
+</header>
+
+<!-- Hero — coral -->
+<section class="hero" data-orb="coral">
+  <div class="wrap">
+    <span class="eyebrow reveal">macOS · Apple Silicon · Early access</span>
+    <h1 class="reveal">
+      The AI that<br>
+      already knows<br>
+      <span style="color: var(--orb); transition: color 1.2s var(--ease);">you.</span>
+    </h1>
+    <p class="lede reveal" style="margin-top: 28px;">
+      Wilson reads your email, calendar, Slack, and projects. When you
+      ask it something it doesn't start with "can you give me more context?"
+      It just answers.
+    </p>
+    <div class="hero__cta reveal" style="display:flex; gap:12px; flex-wrap:wrap; margin-top: 36px;">
+      <a href="download.html" class="btn btn--orb">
+        Download for macOS
+        <svg class="btn__chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v14M5 10l7 7 7-7"/></svg>
+      </a>
+      <a href="pricing.html" class="btn btn--ghost">See pricing</a>
+    </div>
+    <p class="hero__meta reveal" style="margin-top: 20px; font-size: 0.8125rem; color: var(--text-faint);">
+      Free 14-day trial · $40/mo early access · no credit card
+    </p>
+  </div>
+
+  <!-- floating receipts — asymmetric, off-balance, one on each side -->
+  <div class="receipt receipt--left reveal" aria-hidden="true">
+    <div class="receipt__head">
+      <span class="receipt__dot" style="background: var(--c-orange);"></span>
+      <span>9:14 AM · morning brief</span>
+    </div>
+    <p>Design lead emailed about the new roadmap last night. They're on
+    your 10:30. You haven't replied to the thread yet.</p>
+  </div>
+  <div class="receipt receipt--right reveal" aria-hidden="true">
+    <div class="receipt__head">
+      <span class="receipt__dot" style="background: var(--c-teal);"></span>
+      <span>2:47 PM · voice</span>
+    </div>
+    <p>"Start Claude in my current project, ask how to finish fastest."</p>
+    <p class="receipt__foot">Opened Terminal · injected 47 files of context · 14 words → 230</p>
+  </div>
+</section>
+
+<!-- Problem — green -->
+<section class="problem" data-orb="green">
+  <div class="wrap">
+    <div class="problem__grid">
+      <div class="reveal">
+        <span class="eyebrow">The setup tax</span>
+        <h2 style="margin-top: 20px;">Every AI conversation<br>starts from scratch.</h2>
+      </div>
+      <div class="reveal">
+        <p class="lede">
+          You open Claude and type three paragraphs of context. You paste a Slack
+          thread into ChatGPT. You re-explain your project to Cursor for the fifth
+          time this week.
+        </p>
+        <p class="lede" style="margin-top: 16px;">
+          These tools are smart. They just don't know anything about you.
+        </p>
+      </div>
+    </div>
+
+    <!-- asymmetric stack: wide + two narrow -->
+    <div class="pain">
+      <div class="card reveal pain--wide">
+        <div class="card__kicker">Two minutes explaining, thirty seconds asking</div>
+        <h3>Context collapse</h3>
+        <p>Every new chat is a new stranger. Wilson keeps one brain that grows
+        with you — the more you use it, the less you have to say.</p>
+      </div>
+      <div class="card reveal">
+        <div class="card__kicker">Tone</div>
+        <h3>It doesn't write like AI.</h3>
+        <p>Wilson learns your voice from your actual sent mail. The drafts
+        sound like drafts you wrote.</p>
+      </div>
+      <div class="card reveal">
+        <div class="card__kicker">Stack</div>
+        <h3>One tool, not five.</h3>
+        <p>Replaces Superwhisper, Raycast Pro habits, most of your Claude tabs.
+        Keeps the apps you love, talks to them for you.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Features — teal -->
+<section class="features" data-orb="teal">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">What it does</span>
+      <h2 style="margin-top: 20px; max-width: 720px;">
+        Talk to it, type to it, or let it interrupt you when something matters.
+      </h2>
+    </div>
+
+    <div class="feat-grid">
+      <article class="card feat reveal feat--lead">
+        <div class="card__kicker">Knowledge</div>
+        <h3>Knows your people, your projects, your deals.</h3>
+        <p>Wilson plugs into the tools you already use — mail, calendar,
+        chat, code, CRM, docs. Ask <em>"what did finance email me about
+        this week?"</em> and get an actual answer, because Wilson already
+        read the thread.</p>
+      </article>
+
+      <article class="card feat reveal">
+        <div class="card__kicker">Voice</div>
+        <h3>Voice-control your entire Mac.</h3>
+        <p>"Open Linear and check the sprint board." Wilson uses the same
+        accessibility APIs screen readers use, so it works with everything.</p>
+      </article>
+
+      <article class="card feat reveal">
+        <div class="card__kicker">Drafting</div>
+        <h3>Email that sounds like you wrote it.</h3>
+        <p>Wilson reads the thread, knows the recipient, and drafts in your voice.
+        It leaves send to you, always.</p>
+      </article>
+
+      <article class="card feat reveal feat--lead">
+        <div class="card__kicker">Proactive</div>
+        <h3>Tells you things before you ask.</h3>
+        <p>"Meeting with the design lead in 15. Last email was about the
+        new roadmap." Scored by who matters, not what's loudest. Morning
+        brief when you wake up. Nudges when something needs attention.</p>
+      </article>
+
+      <article class="card feat reveal">
+        <div class="card__kicker">Bridges</div>
+        <h3>Talks to Claude Code, Cursor, Codex.</h3>
+        <p>"Start Claude in my current project." Wilson opens the terminal,
+        injects project context, rewrites your prompt for the model.
+        10 words in, 200 out.</p>
+      </article>
+
+      <article class="card feat reveal">
+        <div class="card__kicker">Memory</div>
+        <h3>Save anything with a hotkey.</h3>
+        <p>Grabs the text, the URL, the app you're in, summarizes, files it.
+        Screenshots too, with OCR. Findable by fuzzy intent a month later.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Setup — orange -->
+<section class="how" data-orb="orange">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Setup</span>
+      <h2 style="margin-top: 20px;">Ten minutes, then it's yours.</h2>
+    </div>
+
+    <ol class="steps">
+      <li class="reveal">
+        <div class="steps__num">01</div>
+        <h3>Download one .app file.</h3>
+        <p>Lives in your menu bar. Apple Silicon only.</p>
+      </li>
+      <li class="reveal">
+        <div class="steps__num">02</div>
+        <h3>Wilson interviews you.</h3>
+        <p>Not a form. A conversation. It reads documents you point at, learns
+        your writing style. The 10 minutes here is what makes it useful.</p>
+      </li>
+      <li class="reveal">
+        <div class="steps__num">03</div>
+        <h3>Connect things.</h3>
+        <p>Say "connect Gmail" — Wilson walks you through OAuth with clickable
+        links right in the chat. No YAML, no terminal.</p>
+      </li>
+      <li class="reveal">
+        <div class="steps__num">04</div>
+        <h3>Use it.</h3>
+        <p>Click the orb. Ask. It already knows what you're working on.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- Privacy — back to coral -->
+<section class="privacy" data-orb="coral">
+  <div class="wrap wrap--narrow">
+    <div class="reveal" style="text-align: center;">
+      <span class="eyebrow">Privacy</span>
+      <h2 style="margin-top: 20px;">Your data stays on your Mac.</h2>
+      <p class="lede" style="margin: 20px auto 0;">
+        Wilson's knowledge graph — everything it learns about you — lives
+        locally. Only the minimum needed to answer a prompt is sent to a
+        model, and nothing is kept on a server after.
+      </p>
+    </div>
+
+    <div class="priv">
+      <div class="priv__item reveal">
+        <div class="priv__key">Local brain</div>
+        <p>Your knowledge graph is SQLite on your machine. Not our cloud. Not anyone's.</p>
+      </div>
+      <div class="priv__item reveal">
+        <div class="priv__key">Your accounts</div>
+        <p>OAuth tokens for Gmail, Slack, Calendar, GitHub sit in your Mac's keychain. They never hit a server.</p>
+      </div>
+      <div class="priv__item reveal">
+        <div class="priv__key">Drafts, not sends</div>
+        <p>Wilson writes the email. You click send. There's no setting that lets Wilson send on its own.</p>
+      </div>
+      <div class="priv__item reveal">
+        <div class="priv__key">Burn it all</div>
+        <p>One button wipes the brain, tokens, local data. Nothing lingers.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Final CTA — teal -->
+<section class="final" data-orb="teal">
+  <div class="wrap wrap--narrow" style="text-align:center;">
+    <h2 class="reveal">Stop explaining yourself<br>to your computer.</h2>
+    <p class="lede reveal" style="margin: 24px auto 36px;">
+      Wilson is in early access on macOS. A small, opinionated release while
+      it finds its edges.
+    </p>
+    <div class="reveal" style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap;">
+      <a href="download.html" class="btn btn--orb">Download Wilson</a>
+      <a href="pricing.html" class="btn btn--ghost">See pricing</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Wilson. Built on macOS, for macOS.</p>
+    <p>© 2026 Wilson</p>
+  </div>
+</footer>
+
+<style>
+/* Page-specific layout */
+.hero { padding: 200px 0 160px; position: relative; }
+.hero .wrap { position: relative; z-index: 2; max-width: 880px; }
+.hero h1 { margin: 24px 0 0; }
+
+.receipt {
+  position: absolute;
+  z-index: 1;
+  width: 280px;
+  padding: 16px 18px;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--text-dim);
+  background: color-mix(in oklab, var(--bg-elev) 85%, transparent);
+  backdrop-filter: blur(24px) saturate(1.4);
+  -webkit-backdrop-filter: blur(24px) saturate(1.4);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  box-shadow: 0 24px 60px -20px rgba(0,0,0,0.5);
+}
+.receipt__head {
+  display: flex; align-items: center; gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  color: var(--text-faint);
+  margin-bottom: 10px;
+  letter-spacing: 0.02em;
+}
+.receipt__dot { width: 6px; height: 6px; border-radius: 50%; }
+.receipt__foot { margin-top: 8px; font-family: var(--font-mono); font-size: 0.6875rem; color: var(--text-faint); }
+.receipt--left  { top: 36%; left: 6%; transform: rotate(-2.5deg); transition: transform 0.8s var(--ease), opacity 0.7s; }
+.receipt--right { top: 22%; right: 5%; transform: rotate(2deg); transition: transform 0.8s var(--ease), opacity 0.7s; }
+.receipt--left.in  { transform: rotate(-2.5deg); }
+.receipt--right.in { transform: rotate(2deg); }
+@media (max-width: 980px) {
+  .receipt { display: none; }
+}
+
+.problem__grid {
+  display: grid;
+  grid-template-columns: 5fr 6fr;
+  gap: 80px;
+  margin-bottom: 72px;
+  align-items: end;
+}
+@media (max-width: 720px) {
+  .problem__grid { grid-template-columns: 1fr; gap: 32px; }
+}
+
+.pain { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 16px; }
+.pain--wide { grid-column: span 1; }
+@media (max-width: 860px) {
+  .pain { grid-template-columns: 1fr; }
+}
+
+.section-head { margin-bottom: 64px; max-width: 720px; }
+
+.feat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+.feat--lead { grid-column: span 2; }
+.feat--lead:nth-of-type(4) { grid-column: 2 / span 2; }
+.feat { padding: 32px; }
+.feat h3 { margin-bottom: 12px; }
+.feat em { font-style: italic; color: var(--text); opacity: 0.9; }
+
+.chip-list {
+  list-style: none;
+  display: flex; flex-wrap: wrap; gap: 6px;
+  margin-top: 18px;
+}
+.chip-list li {
+  font-size: 0.75rem;
+  font-family: var(--font-mono);
+  padding: 4px 10px;
+  border: 1px solid var(--rule-strong);
+  border-radius: 999px;
+  color: var(--text-dim);
+}
+@media (max-width: 900px) {
+  .feat-grid { grid-template-columns: 1fr; }
+  .feat--lead, .feat--lead:nth-of-type(4) { grid-column: auto; }
+}
+
+.steps {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  counter-reset: steps;
+}
+.steps li {
+  position: relative;
+  padding-top: 28px;
+  border-top: 1px solid var(--rule);
+}
+.steps__num {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--orb);
+  letter-spacing: 0.06em;
+  margin-bottom: 16px;
+  transition: color 1.2s var(--ease);
+}
+.steps h3 { margin-bottom: 8px; }
+.steps p { color: var(--text-dim); font-size: 0.9375rem; }
+@media (max-width: 900px) {
+  .steps { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 560px) {
+  .steps { grid-template-columns: 1fr; }
+}
+
+.priv {
+  margin-top: 64px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.priv__item {
+  padding: 24px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: color-mix(in oklab, var(--bg-elev) 60%, transparent);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+.priv__key {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--orb);
+  margin-bottom: 8px;
+  letter-spacing: 0.04em;
+  transition: color 1.2s var(--ease);
+}
+.priv__item p { color: var(--text-dim); font-size: 0.9375rem; line-height: 1.55; }
+@media (max-width: 640px) { .priv { grid-template-columns: 1fr; } }
+</style>
+
+<script src="orb.js"></script>
+<script src="halftone-orb.js"></script>
+</body>
+</html>

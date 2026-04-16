@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wilson — download</title>
+<meta name="description" content="Download Wilson for macOS. One .app file, Apple Silicon, lives in your menu bar.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="orb-stage" aria-hidden="true">
+  <div class="orb"></div>
+  <canvas class="orb-canvas"></canvas>
+  <div class="vignette"></div>
+</div>
+
+<header class="nav">
+  <div class="nav__brand">
+    <span class="nav__dot" aria-hidden="true"></span>
+    <span>WILSON</span>
+  </div>
+  <a href="index.html">Home</a>
+  <a href="pricing.html">Pricing</a>
+  <a href="download.html" aria-current="page">Download</a>
+  <button class="theme-toggle" data-theme-toggle aria-label="Toggle theme">
+    <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+    <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+  </button>
+  <a href="#download" class="nav__cta">Download</a>
+</header>
+
+<!-- Hero — coral -->
+<section class="d-hero" data-orb="coral" id="download">
+  <div class="wrap d-hero__grid">
+    <div class="d-hero__copy">
+      <span class="eyebrow reveal">Build 0.9.4 · April 2026</span>
+      <h1 class="reveal" style="margin-top: 20px;">
+        One file.<br>
+        Menu bar.<br>
+        <span style="color: var(--orb); transition: color 1.2s var(--ease);">Yours in 30 seconds.</span>
+      </h1>
+      <p class="lede reveal" style="margin-top: 24px;">
+        Wilson ships as a signed, notarized .app. Drag it into Applications.
+        First launch runs the 10-minute interview.
+      </p>
+
+      <div class="d-dl reveal">
+        <a href="Wilson-0.9.4-arm64.dmg" class="btn btn--orb d-dl__main">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 11.53a4.45 4.45 0 0 1 2.1-3.74 4.52 4.52 0 0 0-3.57-1.93c-1.5-.16-2.93.89-3.7.89-.78 0-1.94-.87-3.2-.84a4.77 4.77 0 0 0-4 2.44c-1.72 2.98-.44 7.39 1.22 9.81.82 1.19 1.79 2.53 3.06 2.48 1.23-.05 1.7-.8 3.18-.8 1.49 0 1.92.8 3.22.77 1.33-.02 2.17-1.22 2.98-2.42a10.7 10.7 0 0 0 1.36-2.76 4.36 4.36 0 0 1-2.65-4zM14.93 4.23A4.4 4.4 0 0 0 15.95 1a4.47 4.47 0 0 0-2.91 1.51 4.18 4.18 0 0 0-1.06 3.1 3.7 3.7 0 0 0 2.95-1.38z"/></svg>
+          Download for macOS
+          <span class="d-dl__size">·  36 MB</span>
+        </a>
+        <p class="d-dl__meta">
+          Apple Silicon (M1 or later) · macOS 14 Sonoma+
+        </p>
+        <p class="d-dl__alt">
+          <a href="https://github.com/getwilson/app/releases">Release notes</a>
+          <span>·</span>
+          <a href="https://github.com/getwilson/app/releases/download/v0.9.4/Wilson-0.9.4.sha256">Checksum (SHA-256)</a>
+        </p>
+      </div>
+    </div>
+
+    <aside class="d-hero__panel reveal" aria-label="install trace">
+      <div class="trace">
+        <div class="trace__bar">
+          <span class="trace__lamp" style="background:#ff5f57"></span>
+          <span class="trace__lamp" style="background:#febc2e"></span>
+          <span class="trace__lamp" style="background:#28c840"></span>
+          <span class="trace__title">Wilson.app · install</span>
+        </div>
+        <div class="trace__body">
+          <p class="trace__line"><span class="trace__ts">0.0s</span> download begins <span class="trace__ok">36.2 MB</span></p>
+          <p class="trace__line"><span class="trace__ts">3.1s</span> .dmg mounted</p>
+          <p class="trace__line"><span class="trace__ts">3.4s</span> dragged to /Applications</p>
+          <p class="trace__line"><span class="trace__ts">3.9s</span> Gatekeeper: <span class="trace__ok">notarized ✓</span></p>
+          <p class="trace__line"><span class="trace__ts">4.1s</span> first launch</p>
+          <p class="trace__line trace__line--orb"><span class="trace__ts">4.2s</span> Wilson: "hey. want to tell me about your work?"</p>
+        </div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- Requirements — green -->
+<section class="d-req" data-orb="green">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Requirements</span>
+      <h2 style="margin-top: 20px;">What Wilson needs.</h2>
+    </div>
+
+    <div class="req-grid">
+      <div class="req reveal">
+        <div class="req__label">Chip</div>
+        <div class="req__value">Apple Silicon</div>
+        <p>M1, M2, M3, M4. No Intel build — the local models need the Neural Engine.</p>
+      </div>
+      <div class="req reveal">
+        <div class="req__label">macOS</div>
+        <div class="req__value">14 Sonoma<span class="req__or"> or newer</span></div>
+        <p>Tested on Sequoia (15) and Tahoe (16). Sonoma is the floor.</p>
+      </div>
+      <div class="req reveal">
+        <div class="req__label">RAM</div>
+        <div class="req__value">16 GB<span class="req__or"> min</span></div>
+        <p>8 GB machines will work. You won't love it.</p>
+      </div>
+      <div class="req reveal">
+        <div class="req__label">Disk</div>
+        <div class="req__value">~2 GB</div>
+        <p>App is small. Your knowledge graph grows with you.</p>
+      </div>
+      <div class="req reveal">
+        <div class="req__label">Permissions</div>
+        <div class="req__value">Accessibility, Microphone</div>
+        <p>Accessibility for voice control of other apps. Microphone for voice input.
+        Both prompted on first use, not preemptively.</p>
+      </div>
+      <div class="req reveal">
+        <div class="req__label">Windows / Linux</div>
+        <div class="req__value">Not today</div>
+        <p>Wilson is built on macOS accessibility APIs. A Windows build is a different product.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- After download — teal -->
+<section class="d-after" data-orb="teal">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">After the download</span>
+      <h2 style="margin-top: 20px;">What the first ten minutes<br>actually look like.</h2>
+    </div>
+
+    <div class="after">
+      <div class="after__line" aria-hidden="true"></div>
+
+      <div class="after__step reveal">
+        <div class="after__num">01</div>
+        <div>
+          <h3>Move to Applications, open.</h3>
+          <p>Gatekeeper check passes — Wilson is notarized. The orb appears in
+          your menu bar. That's it; no launchpad clutter.</p>
+        </div>
+      </div>
+
+      <div class="after__step reveal">
+        <div class="after__num">02</div>
+        <div>
+          <h3>Wilson asks a few questions.</h3>
+          <p>What do you do, who do you work with, what are you working on this
+          week. Talk or type — it's a real conversation, not a form. Skip
+          anything that feels weird.</p>
+        </div>
+      </div>
+
+      <div class="after__step reveal">
+        <div class="after__num">03</div>
+        <div>
+          <h3>Point it at things to read.</h3>
+          <p>A few sent emails so it learns your voice. A project doc or two.
+          A Figma or Notion link. Drag and drop, Wilson reads.</p>
+        </div>
+      </div>
+
+      <div class="after__step reveal">
+        <div class="after__num">04</div>
+        <div>
+          <h3>Connect accounts — one at a time.</h3>
+          <p>"Connect Gmail." Wilson posts a clickable OAuth link in the chat.
+          Same for Slack, Calendar, GitHub, Linear, HubSpot. You approve each
+          scope yourself.</p>
+        </div>
+      </div>
+
+      <div class="after__step reveal">
+        <div class="after__num">05</div>
+        <div>
+          <h3>Start using it.</h3>
+          <p>Press ⌥Space. Ask the thing you were going to google. Wilson
+          already knows the half of it.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Changelog — orange -->
+<section class="d-log" data-orb="orange">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Changelog</span>
+      <h2 style="margin-top: 20px;">What shipped lately.</h2>
+    </div>
+
+    <ol class="log">
+      <li class="log__item reveal">
+        <div class="log__meta">
+          <span class="log__ver">0.9.4</span>
+          <span class="log__date">April 16, 2026</span>
+        </div>
+        <div>
+          <h3>Smart notifications, grown up.</h3>
+          <p>Morning brief now scores nudges by who matters to you, not what's
+          loudest. Action feedback UI when Wilson does something on your
+          behalf. Audit processor fixes. Menu bar pulses when there's
+          something you'll want to look at.</p>
+        </div>
+      </li>
+      <li class="log__item reveal">
+        <div class="log__meta">
+          <span class="log__ver">0.9.3</span>
+          <span class="log__date">April 12, 2026</span>
+        </div>
+        <div>
+          <h3>Streaming pipeline bridges all 30+ capabilities.</h3>
+          <p>One unified pipeline replaces the legacy bridge. Every capability
+          streams. Injected current time into system prompt so Wilson knows
+          what day it is.</p>
+        </div>
+      </li>
+      <li class="log__item reveal">
+        <div class="log__meta">
+          <span class="log__ver">0.9.2</span>
+          <span class="log__date">April 4, 2026</span>
+        </div>
+        <div>
+          <h3>Confirm flow, security pass.</h3>
+          <p>Destructive actions now route through a confirm modal. Passed a
+          comprehensive security audit — secrets handling, IPC sandboxing,
+          keychain storage. Nothing exciting for you, a lot of work for us.</p>
+        </div>
+      </li>
+    </ol>
+
+    <p class="log__more reveal">
+      <a href="https://github.com/getwilson/app/releases">Full release history →</a>
+    </p>
+  </div>
+</section>
+
+<!-- Help — coral -->
+<section class="d-help" data-orb="coral">
+  <div class="wrap wrap--narrow" style="text-align:center;">
+    <h2 class="reveal">Something went sideways?</h2>
+    <p class="lede reveal" style="margin: 20px auto 36px;">
+      Check the release notes for known issues, or open a ticket on the
+      public tracker. Most reports are triaged the same day.
+    </p>
+    <div class="reveal" style="display:flex; gap:12px; justify-content:center; flex-wrap: wrap;">
+      <a href="https://github.com/getwilson/app/issues" class="btn btn--orb">Open a ticket</a>
+      <a href="pricing.html" class="btn btn--ghost">See pricing</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Wilson. Built on macOS, for macOS.</p>
+    <p>© 2026 Wilson</p>
+  </div>
+</footer>
+
+<style>
+/* Hero */
+.d-hero { padding: 180px 0 120px; }
+.d-hero__grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 64px;
+  align-items: center;
+}
+@media (max-width: 960px) {
+  .d-hero__grid { grid-template-columns: 1fr; gap: 40px; }
+}
+
+.d-dl { margin-top: 36px; }
+.d-dl__main {
+  font-size: 1rem;
+  padding: 16px 24px;
+}
+.d-dl__size {
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  opacity: 0.7;
+  margin-left: 4px;
+}
+.d-dl__meta {
+  margin-top: 14px;
+  font-size: 0.875rem;
+  color: var(--text-dim);
+}
+.d-dl__alt {
+  margin-top: 10px;
+  font-size: 0.8125rem;
+  color: var(--text-faint);
+  font-family: var(--font-mono);
+}
+.d-dl__alt a { color: var(--text-dim); }
+.d-dl__alt a:hover { color: var(--text); }
+.d-dl__alt span { margin: 0 8px; opacity: 0.4; }
+
+/* Trace panel */
+.trace {
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: color-mix(in oklab, var(--bg-sunk) 85%, transparent);
+  backdrop-filter: blur(24px) saturate(1.3);
+  -webkit-backdrop-filter: blur(24px) saturate(1.3);
+  overflow: hidden;
+  box-shadow: 0 40px 100px -40px rgba(0,0,0,0.6);
+}
+.trace__bar {
+  display: flex; align-items: center; gap: 8px;
+  padding: 12px 14px;
+  background: color-mix(in oklab, var(--bg-elev) 80%, transparent);
+  border-bottom: 1px solid var(--rule);
+}
+.trace__lamp { width: 11px; height: 11px; border-radius: 50%; }
+.trace__title {
+  margin-left: 12px;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-faint);
+}
+.trace__body { padding: 18px 20px; }
+.trace__line {
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  line-height: 1.85;
+  color: var(--text-dim);
+}
+.trace__ts {
+  display: inline-block;
+  width: 40px;
+  color: var(--text-faint);
+}
+.trace__ok { color: var(--c-green); }
+.trace__line--orb {
+  color: var(--text);
+  padding-top: 10px;
+  margin-top: 6px;
+  border-top: 1px dashed var(--rule);
+}
+.trace__line--orb::before {
+  content: "◉ ";
+  color: var(--orb);
+  transition: color 1.2s var(--ease);
+}
+
+/* Requirements */
+.req-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+.req {
+  padding: 28px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: color-mix(in oklab, var(--bg-elev) 70%, transparent);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+.req__label {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+}
+.req__value {
+  margin: 8px 0 12px;
+  font-size: 1.375rem;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+.req__or { color: var(--text-dim); font-weight: 400; font-size: 0.9375rem; }
+.req p {
+  color: var(--text-dim);
+  font-size: 0.875rem;
+  line-height: 1.55;
+}
+@media (max-width: 900px) { .req-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .req-grid { grid-template-columns: 1fr; } }
+
+/* After */
+.after {
+  position: relative;
+  padding-left: 8px;
+}
+.after__line {
+  position: absolute;
+  left: 23px; top: 14px; bottom: 14px;
+  width: 1px;
+  background: linear-gradient(to bottom, var(--rule-strong), var(--rule), transparent);
+}
+.after__step {
+  display: grid;
+  grid-template-columns: 48px 1fr;
+  gap: 24px;
+  padding: 18px 0;
+  align-items: start;
+}
+.after__num {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--orb);
+  background: var(--bg);
+  border: 1px solid color-mix(in oklab, var(--orb) 50%, var(--rule));
+  width: 32px; height: 32px;
+  border-radius: 50%;
+  display: grid; place-items: center;
+  transition: color 1.2s var(--ease), border-color 1.2s var(--ease);
+  position: relative; z-index: 1;
+}
+.after__step h3 { margin-bottom: 6px; }
+.after__step p { color: var(--text-dim); font-size: 0.9375rem; line-height: 1.6; max-width: 620px; }
+
+/* Changelog */
+.log { list-style: none; display: flex; flex-direction: column; gap: 0; }
+.log__item {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 40px;
+  padding: 32px 0;
+  border-top: 1px solid var(--rule);
+  align-items: start;
+}
+.log__item:last-child { border-bottom: 1px solid var(--rule); }
+.log__meta { display: flex; flex-direction: column; gap: 4px; }
+.log__ver {
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  color: var(--orb);
+  transition: color 1.2s var(--ease);
+}
+.log__date {
+  font-size: 0.8125rem;
+  color: var(--text-faint);
+}
+.log__item h3 { margin-bottom: 8px; }
+.log__item p { color: var(--text-dim); font-size: 0.9375rem; line-height: 1.6; max-width: 680px; }
+.log__more {
+  margin-top: 32px;
+  font-size: 0.9375rem;
+}
+.log__more a { color: var(--text-dim); }
+.log__more a:hover { color: var(--text); }
+
+@media (max-width: 720px) {
+  .log__item { grid-template-columns: 1fr; gap: 12px; }
+}
+
+.d-help { padding: 120px 0 140px; }
+</style>
+
+<script src="orb.js"></script>
+<script src="halftone-orb.js"></script>
+</body>
+</html>

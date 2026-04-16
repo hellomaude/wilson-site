@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wilson — pricing</title>
+<meta name="description" content="One plan, one price. $40/mo early access, locked forever. Replaces the stack you're already paying for.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="orb-stage" aria-hidden="true">
+  <div class="orb"></div>
+  <canvas class="orb-canvas"></canvas>
+  <div class="vignette"></div>
+</div>
+
+<header class="nav">
+  <div class="nav__brand">
+    <span class="nav__dot" aria-hidden="true"></span>
+    <span>WILSON</span>
+  </div>
+  <a href="index.html">Home</a>
+  <a href="pricing.html" aria-current="page">Pricing</a>
+  <a href="download.html">Download</a>
+  <button class="theme-toggle" data-theme-toggle aria-label="Toggle theme">
+    <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+    <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+  </button>
+  <a href="download.html" class="nav__cta">Download</a>
+</header>
+
+<!-- Hero — coral -->
+<section class="p-hero" data-orb="coral">
+  <div class="wrap">
+    <span class="eyebrow reveal">Pricing</span>
+    <h1 class="reveal" style="margin-top: 20px; max-width: 900px;">
+      One plan.<br>
+      <span style="color: var(--orb); transition: color 1.2s var(--ease);">$40 a month.</span><br>
+      Locked for life if you're early.
+    </h1>
+    <p class="lede reveal" style="margin-top: 28px;">
+      No team tier. No "business" tier. No feature gating. The whole app, for
+      anyone who shows up while it's still small.
+    </p>
+  </div>
+</section>
+
+<!-- Tiers — green -->
+<section class="p-tiers" data-orb="green">
+  <div class="wrap">
+    <div class="tiers">
+
+      <article class="tier tier--past reveal">
+        <header class="tier__head">
+          <h3>Closed beta</h3>
+          <span class="tier__tag">Q1 · closed</span>
+        </header>
+        <div class="tier__price"><span class="tier__amount">Free</span></div>
+        <p class="tier__blurb">The first 30 users. They broke it, we fixed it. Thank you.</p>
+        <ul class="tier__list">
+          <li>Full app, no limits</li>
+          <li>Grandfathered at $0 forever</li>
+          <li>Weekly builds, weekly feedback calls</li>
+        </ul>
+      </article>
+
+      <article class="tier tier--now reveal" aria-label="current plan">
+        <header class="tier__head">
+          <h3>Early access</h3>
+          <span class="tier__tag tier__tag--live">Now</span>
+        </header>
+        <div class="tier__price">
+          <span class="tier__amount">$40</span>
+          <span class="tier__per">/ month</span>
+        </div>
+        <p class="tier__blurb">Price locks the day you sign up. When it goes to $60, you don't.</p>
+        <ul class="tier__list">
+          <li>Everything Wilson does</li>
+          <li>Every supported integration</li>
+          <li>Voice control, proactive briefs, context bridge</li>
+          <li>Inference included — no separate API bill</li>
+          <li>Local database, your data stays on your Mac</li>
+          <li>14 days free, no card</li>
+        </ul>
+        <a href="download.html" class="btn btn--orb tier__cta">
+          Start 14-day trial
+          <svg class="btn__chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+      </article>
+
+      <article class="tier tier--future reveal">
+        <header class="tier__head">
+          <h3>After GA</h3>
+          <span class="tier__tag">Later this year</span>
+        </header>
+        <div class="tier__price">
+          <span class="tier__amount">$60</span>
+          <span class="tier__per">/ month</span>
+        </div>
+        <p class="tier__blurb">New users, post-GA. Existing users stay at $40.</p>
+        <ul class="tier__list">
+          <li>Same app</li>
+          <li>Team features, if they ship</li>
+          <li>Annual option at that point</li>
+        </ul>
+      </article>
+
+    </div>
+
+    <p class="tiers__foot reveal">
+      No free tier. No ads. No data sale. Wilson is small on purpose.
+    </p>
+  </div>
+</section>
+
+<!-- Replaces — teal -->
+<section class="p-replace" data-orb="teal">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Math</span>
+      <h2 style="margin-top: 20px;">What you're already paying<br>for parts of Wilson.</h2>
+      <p class="lede" style="margin-top: 20px;">
+        You don't have to cancel anything. But if you want to, here's the damage.
+      </p>
+    </div>
+
+    <div class="stack reveal">
+      <div class="stack__row">
+        <span class="stack__name">Superwhisper Pro</span>
+        <span class="stack__what">voice dictation</span>
+        <span class="stack__price">$8.49</span>
+      </div>
+      <div class="stack__row">
+        <span class="stack__name">Raycast Pro</span>
+        <span class="stack__what">AI launcher</span>
+        <span class="stack__price">$10</span>
+      </div>
+      <div class="stack__row">
+        <span class="stack__name">Claude Pro</span>
+        <span class="stack__what">chat + desktop</span>
+        <span class="stack__price">$20</span>
+      </div>
+      <div class="stack__row">
+        <span class="stack__name">Granola / Fathom</span>
+        <span class="stack__what">meeting notes</span>
+        <span class="stack__price">$18</span>
+      </div>
+      <div class="stack__row">
+        <span class="stack__name">Reclaim / Motion</span>
+        <span class="stack__what">calendar AI</span>
+        <span class="stack__price">$19</span>
+      </div>
+      <div class="stack__total">
+        <span>Stack total</span>
+        <span>$75.49 / mo</span>
+      </div>
+      <div class="stack__wilson">
+        <span>Wilson</span>
+        <span>$40 / mo</span>
+      </div>
+    </div>
+
+    <p class="stack__foot reveal">
+      Wilson isn't a replacement for any of those, specifically. It's a
+      replacement for needing all of them at once.
+    </p>
+  </div>
+</section>
+
+<!-- FAQ — orange -->
+<section class="p-faq" data-orb="orange">
+  <div class="wrap wrap--narrow">
+    <div class="section-head reveal">
+      <span class="eyebrow">Details</span>
+      <h2 style="margin-top: 20px;">The fine print, without the fine print.</h2>
+    </div>
+
+    <div class="faq">
+      <details class="faq__item reveal" open>
+        <summary>What does "locked forever" actually mean?</summary>
+        <p>If you subscribe while Wilson is in early access, your card gets
+        billed $40 every month as long as you want the app. When the price
+        goes to $60 for new people, yours stays $40. Cancel and resubscribe
+        later and you're back at whatever the current price is.</p>
+      </details>
+
+      <details class="faq__item reveal">
+        <summary>Is there a free plan?</summary>
+        <p>No. 14-day trial, no card, then $40. A free tier would mean
+        running someone else's inference — and that means your data on
+        someone's servers. Not the deal.</p>
+      </details>
+
+      <details class="faq__item reveal">
+        <summary>Do I pay for OpenAI or Anthropic on top?</summary>
+        <p>No. The $40 covers inference — no separate API bill to juggle,
+        no per-token math, no surprise invoices from another company at
+        the end of the month. One price, everything included.</p>
+      </details>
+
+      <details class="faq__item reveal">
+        <summary>Refunds?</summary>
+        <p>Full refund within the first 30 days, no questions. After that,
+        cancel any time and billing stops at the end of the period.</p>
+      </details>
+
+      <details class="faq__item reveal">
+        <summary>Team / company plans?</summary>
+        <p>Not yet. If your company wants to buy Wilson for a team, just
+        buy individual seats for now — a proper team plan will ship when
+        the shape of it is obvious.</p>
+      </details>
+
+      <details class="faq__item reveal">
+        <summary>Education / non-profit?</summary>
+        <p>Discounted pricing is available for students, teachers, and
+        registered non-profits. Details on the download page.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- Final -->
+<section class="p-final" data-orb="coral">
+  <div class="wrap wrap--narrow" style="text-align:center;">
+    <h2 class="reveal">Still $40.<br>Less than a dinner.</h2>
+    <div class="reveal" style="display:flex; gap:12px; justify-content:center; margin-top: 36px; flex-wrap:wrap;">
+      <a href="download.html" class="btn btn--orb">Start 14-day trial</a>
+      <a href="index.html" class="btn btn--ghost">Back to overview</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Wilson. Built on macOS, for macOS.</p>
+    <p>© 2026 Wilson</p>
+  </div>
+</footer>
+
+<style>
+.p-hero { padding: 200px 0 100px; }
+.p-hero h1 { line-height: 1.05; }
+
+.tiers {
+  display: grid;
+  grid-template-columns: 0.85fr 1.2fr 0.85fr;
+  gap: 16px;
+  align-items: stretch;
+}
+.tier {
+  position: relative;
+  padding: 32px 28px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-lg);
+  background: color-mix(in oklab, var(--bg-elev) 80%, transparent);
+  backdrop-filter: blur(24px) saturate(1.3);
+  -webkit-backdrop-filter: blur(24px) saturate(1.3);
+  display: flex; flex-direction: column;
+}
+.tier--past, .tier--future { opacity: 0.78; }
+.tier--now {
+  border: 1px solid color-mix(in oklab, var(--orb) 40%, var(--rule));
+  box-shadow: 0 0 0 1px color-mix(in oklab, var(--orb) 20%, transparent),
+              0 40px 80px -40px color-mix(in oklab, var(--orb) 40%, transparent);
+  transform: translateY(-8px);
+}
+.tier__head {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-bottom: 20px;
+}
+.tier h3 { font-size: 1.0625rem; letter-spacing: -0.005em; }
+.tier__tag {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  color: var(--text-faint);
+  padding: 3px 8px;
+  border: 1px solid var(--rule-strong);
+  border-radius: 999px;
+  letter-spacing: 0.02em;
+}
+.tier__tag--live {
+  color: var(--orb);
+  border-color: color-mix(in oklab, var(--orb) 50%, var(--rule));
+  transition: color 1.2s var(--ease), border-color 1.2s var(--ease);
+}
+.tier__price {
+  display: flex; align-items: baseline; gap: 6px;
+  margin: 6px 0 18px;
+}
+.tier__amount {
+  font-size: 2.75rem;
+  font-weight: 600;
+  letter-spacing: -0.035em;
+}
+.tier__per {
+  font-size: 0.9375rem;
+  color: var(--text-dim);
+}
+.tier__blurb {
+  font-size: 0.9375rem;
+  color: var(--text-dim);
+  line-height: 1.55;
+  margin-bottom: 24px;
+}
+.tier__list {
+  list-style: none;
+  display: flex; flex-direction: column; gap: 10px;
+  margin-bottom: 28px;
+}
+.tier__list li {
+  padding-left: 22px;
+  position: relative;
+  font-size: 0.9375rem;
+  color: var(--text);
+  line-height: 1.5;
+}
+.tier__list li::before {
+  content: "";
+  position: absolute;
+  left: 2px; top: 9px;
+  width: 10px; height: 6px;
+  border-left: 1.5px solid var(--orb);
+  border-bottom: 1.5px solid var(--orb);
+  transform: rotate(-45deg);
+  transition: border-color 1.2s var(--ease);
+}
+.tier--past .tier__list li,
+.tier--future .tier__list li { color: var(--text-dim); }
+.tier--past .tier__list li::before,
+.tier--future .tier__list li::before { border-color: var(--text-faint); }
+.tier__cta { margin-top: auto; justify-content: center; }
+
+.tiers__foot {
+  margin-top: 56px;
+  text-align: center;
+  color: var(--text-dim);
+  font-size: 0.9375rem;
+  max-width: 640px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media (max-width: 900px) {
+  .tiers { grid-template-columns: 1fr; }
+  .tier--now { transform: none; }
+}
+
+/* Stack comparison */
+.stack {
+  margin-top: 24px;
+  padding: 32px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-lg);
+  background: color-mix(in oklab, var(--bg-elev) 60%, transparent);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+.stack__row, .stack__total, .stack__wilson {
+  display: grid;
+  grid-template-columns: 200px 1fr auto;
+  gap: 16px;
+  align-items: baseline;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--rule);
+}
+.stack__row:last-of-type { border-bottom: 1px solid var(--rule-strong); }
+.stack__name { font-weight: 500; }
+.stack__what { color: var(--text-dim); font-size: 0.9375rem; }
+.stack__price { font-family: var(--font-mono); font-size: 0.9375rem; color: var(--text-dim); }
+.stack__total {
+  padding-top: 20px;
+  font-weight: 500;
+  border-bottom: 1px dashed var(--rule-strong);
+}
+.stack__total span:last-child { font-family: var(--font-mono); color: var(--text); }
+.stack__wilson {
+  padding: 20px 0 4px;
+  border-bottom: none;
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+.stack__wilson span:last-child {
+  color: var(--orb);
+  transition: color 1.2s var(--ease);
+  font-family: var(--font-mono);
+}
+.stack__foot {
+  margin-top: 32px;
+  text-align: center;
+  color: var(--text-dim);
+  max-width: 560px;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 0.9375rem;
+}
+
+@media (max-width: 640px) {
+  .stack__row, .stack__total, .stack__wilson { grid-template-columns: 1fr auto; }
+  .stack__what { display: none; }
+}
+
+/* FAQ */
+.faq { display: flex; flex-direction: column; gap: 4px; margin-top: 24px; }
+.faq__item {
+  padding: 20px 4px;
+  border-bottom: 1px solid var(--rule);
+}
+.faq__item summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  list-style: none;
+  cursor: pointer;
+  font-size: 1.0625rem;
+  font-weight: 500;
+  padding: 4px 0;
+  letter-spacing: -0.005em;
+}
+.faq__item summary::-webkit-details-marker { display: none; }
+.faq__item summary::after {
+  content: "+";
+  font-size: 1.5rem;
+  font-weight: 300;
+  color: var(--text-dim);
+  transition: transform 0.25s var(--ease), color 0.2s;
+}
+.faq__item[open] summary::after { transform: rotate(45deg); color: var(--orb); }
+.faq__item p {
+  margin-top: 12px;
+  color: var(--text-dim);
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  max-width: 640px;
+}
+
+.p-final { padding: 140px 0 160px; }
+</style>
+
+<script src="orb.js"></script>
+<script src="halftone-orb.js"></script>
+</body>
+</html>
